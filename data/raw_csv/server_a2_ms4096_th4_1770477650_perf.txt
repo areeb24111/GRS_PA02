@@ -1,0 +1,11 @@
+
+ Performance counter stats for process id '36587':
+
+   118,014,201,519      cycles                                                                
+    96,227,063,515      instructions                     #    0.82  insn per cycle            
+     4,888,266,838      cache-references                                                      
+           833,014      cache-misses                     #    0.02% of all cache refs         
+               285      context-switches                                                      
+
+      11.002043189 seconds time elapsed
+

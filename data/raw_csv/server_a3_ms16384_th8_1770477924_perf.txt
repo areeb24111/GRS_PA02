@@ -1,0 +1,11 @@
+
+ Performance counter stats for process id '37049':
+
+   178,429,807,319      cycles                                                                
+    93,938,658,839      instructions                     #    0.53  insn per cycle            
+    11,897,630,336      cache-references                                                      
+       313,033,409      cache-misses                     #    2.63% of all cache refs         
+           434,331      context-switches                                                      
+
+      11.005587857 seconds time elapsed
+

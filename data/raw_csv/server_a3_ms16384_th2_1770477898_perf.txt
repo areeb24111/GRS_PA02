@@ -1,0 +1,11 @@
+
+ Performance counter stats for process id '37007':
+
+    64,037,013,958      cycles                                                                
+    57,548,149,698      instructions                     #    0.90  insn per cycle            
+     3,960,624,762      cache-references                                                      
+           361,176      cache-misses                     #    0.01% of all cache refs         
+               109      context-switches                                                      
+
+      11.001649646 seconds time elapsed
+

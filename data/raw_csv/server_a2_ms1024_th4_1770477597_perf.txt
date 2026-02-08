@@ -1,0 +1,11 @@
+
+ Performance counter stats for process id '36503':
+
+   118,738,749,471      cycles                                                                
+    91,945,991,622      instructions                     #    0.77  insn per cycle            
+     3,617,401,333      cache-references                                                      
+         1,026,126      cache-misses                     #    0.03% of all cache refs         
+               206      context-switches                                                      
+
+      11.002240302 seconds time elapsed
+

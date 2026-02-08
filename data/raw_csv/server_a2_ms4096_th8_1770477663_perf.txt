@@ -1,0 +1,11 @@
+
+ Performance counter stats for process id '36608':
+
+   176,315,893,517      cycles                                                                
+   109,106,564,270      instructions                     #    0.62  insn per cycle            
+     8,094,960,660      cache-references                                                      
+        29,577,431      cache-misses                     #    0.37% of all cache refs         
+           629,982      context-switches                                                      
+
+      11.002931534 seconds time elapsed
+

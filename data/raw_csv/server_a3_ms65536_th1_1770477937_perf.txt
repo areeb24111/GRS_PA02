@@ -1,0 +1,11 @@
+
+ Performance counter stats for process id '37076':
+
+    33,725,711,199      cycles                                                                
+    23,498,479,745      instructions                     #    0.70  insn per cycle            
+     3,772,916,183      cache-references                                                      
+           289,053      cache-misses                     #    0.01% of all cache refs         
+                58      context-switches                                                      
+
+      11.001499651 seconds time elapsed
+

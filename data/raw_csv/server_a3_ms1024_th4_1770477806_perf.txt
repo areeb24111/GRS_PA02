@@ -1,0 +1,11 @@
+
+ Performance counter stats for process id '36853':
+
+   116,581,497,434      cycles                                                                
+    93,564,537,116      instructions                     #    0.80  insn per cycle            
+     3,345,354,812      cache-references                                                      
+           834,154      cache-misses                     #    0.02% of all cache refs         
+               330      context-switches                                                      
+
+      11.001622790 seconds time elapsed
+

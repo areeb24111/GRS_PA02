@@ -1,0 +1,11 @@
+
+ Performance counter stats for process id '36904':
+
+    35,478,766,973      cycles                                                                
+    33,474,363,834      instructions                     #    0.94  insn per cycle            
+     1,395,474,413      cache-references                                                      
+           216,218      cache-misses                     #    0.02% of all cache refs         
+                77      context-switches                                                      
+
+      11.001566379 seconds time elapsed
+

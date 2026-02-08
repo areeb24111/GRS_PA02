@@ -1,0 +1,11 @@
+
+ Performance counter stats for process id '36485':
+
+    65,161,395,348      cycles                                                                
+    58,508,258,853      instructions                     #    0.90  insn per cycle            
+     1,839,739,990      cache-references                                                      
+           347,073      cache-misses                     #    0.02% of all cache refs         
+               241      context-switches                                                      
+
+      11.001850642 seconds time elapsed
+

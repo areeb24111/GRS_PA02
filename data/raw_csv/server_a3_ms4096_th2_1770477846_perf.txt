@@ -1,0 +1,11 @@
+
+ Performance counter stats for process id '36919':
+
+    63,191,762,705      cycles                                                                
+    59,604,109,548      instructions                     #    0.94  insn per cycle            
+     2,344,834,145      cache-references                                                      
+           432,050      cache-misses                     #    0.02% of all cache refs         
+               166      context-switches                                                      
+
+      11.001729257 seconds time elapsed
+

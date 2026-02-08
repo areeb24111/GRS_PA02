@@ -1,0 +1,11 @@
+
+ Performance counter stats for process id '37110':
+
+   116,631,994,938      cycles                                                                
+    64,575,575,264      instructions                     #    0.55  insn per cycle            
+    11,892,445,717      cache-references                                                      
+         2,560,649      cache-misses                     #    0.02% of all cache refs         
+               380      context-switches                                                      
+
+      11.001366767 seconds time elapsed
+

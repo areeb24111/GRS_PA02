@@ -1,0 +1,11 @@
+
+ Performance counter stats for process id '36722':
+
+    33,906,759,504      cycles                                                                
+    23,197,397,246      instructions                     #    0.68  insn per cycle            
+     3,698,041,714      cache-references                                                      
+           389,403      cache-misses                     #    0.01% of all cache refs         
+               268      context-switches                                                      
+
+      11.001466835 seconds time elapsed
+
